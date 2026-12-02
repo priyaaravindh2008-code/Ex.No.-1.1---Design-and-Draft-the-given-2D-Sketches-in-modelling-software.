@@ -64,6 +64,9 @@ Step 5: Trimming and Dimensioning
 
 ## OUTPUT
 
+<img width="662" height="612" alt="image" src="https://github.com/user-attachments/assets/e7443f21-e86d-4c49-ba08-cd6930f4675f" />
+
+
 <img width="1003" height="707" alt="Screenshot 2026-12-01 172304" src="https://github.com/user-attachments/assets/f727fa2e-328d-46a1-b08c-be277a6dc8ca" />
 
 
